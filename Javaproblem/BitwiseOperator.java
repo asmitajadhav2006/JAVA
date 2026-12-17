@@ -76,7 +76,7 @@ System.out.println("Number of set bits: " + count);
      else{
           System.out.println("Not a power of 2");
 
-    }*/
+    }
    //Swap two numbers without using third variable
     int a=5;
     int b=10;
@@ -85,5 +85,30 @@ System.out.println("Number of set bits: " + count);
         b = a ^ b;
         a = a ^ b;
         System.out.println("After swapping: a = " + a + ", b = " + b);
+}*/
+
+//Find the unique element in an array where every element appears twice except for one
+
+      /*  int[] arr = {2, 3, 5, 4, 3, 2, 4};
+
+        int unique = 0;
+
+        for (int i = 0; i < arr.length; i++) {
+            unique = unique ^ arr[i];
+        }
+
+        System.out.println("Unique element is: " + unique);
+    }*/
+
+        int n = 12;
+
+        int result = n & (n - 1);
+
+        System.out.println("Original number: " + n);
+        System.out.println("After removing last set bit: " + result);
+        System.out.println("Last set bit of " + n + " is: " + (n & -n));
+    }
 }
-}
+
+
+
