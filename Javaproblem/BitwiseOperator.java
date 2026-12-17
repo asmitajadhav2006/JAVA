@@ -58,7 +58,7 @@ public class BitwiseOperator {
         n=n>>1;
     }
     System.out.println("Number of set bits: " + count);
-*/
+
 int n=0;
 int count=0;
 while(n!=0){
@@ -69,12 +69,21 @@ while(n!=0){
 }
 System.out.println("Number of set bits: " + count);
    //to check the number is power of 2 or not
-   /*int n=16;
+   int n=16;
     if((n & (n-1))==0){
           System.out.println("Power of 2");
      }
      else{
           System.out.println("Not a power of 2");
+
     }*/
+   //Swap two numbers without using third variable
+    int a=5;
+    int b=10;
+        System.out.println("Before swapping: a = " + a + ", b = " + b);
+        a = a ^ b;
+        b = a ^ b;
+        a = a ^ b;
+        System.out.println("After swapping: a = " + a + ", b = " + b);
 }
 }
