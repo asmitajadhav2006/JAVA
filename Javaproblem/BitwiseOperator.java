@@ -1,0 +1,52 @@
+package Javaproblem;
+
+public class BitwiseOperator {
+     public static void main(String[] args) {
+        /*int a=5;
+        int b=6;
+        System.out.println("Bitwise AND of a and b is: " + (a & b));
+        System.out.println("Bitwise OR of a and b is: " + (a | b));
+        System.out.println("Bitwise XOR of a and b is: " + (a ^ b));
+        System.out.println("Bitwise NOT of a is: " + (~a));
+        System.out.println("Bitwise NOT of b is: " + (~b));
+        System.out.println("Left shift of a by 1 is: " + (a << 1));
+        System.out.println("Right shift of b by 1 is: " + (b >> 1));
+        System.out.println("Unsigned right shift of b by 1 is: " + (b >>> 1));
+        System.out.println("Left shift of b by 2 is: " + (b << 2));
+        System.out.println("Right shift of a by 2 is: " + (a >> 2));*/
+// in left shift if the number is multiplied by 2 and in right shift the number is divided by 2
+      /*  int a=5;
+        for(int i=1;i<=32;i++){
+            System.out.println("Left shift of a by "+i+" is: " + (a << i));
+            System.out.println("Right shift of a by "+i+" is: " + (a >> i));
+
+        
+        int n=100;
+            for(int i=1;i<=10;i++){
+            System.out.println("Left shift of a by "+i+" is: " + (n << i));
+            System.out.println("Right shift of a by "+i+" is: " + (n >> i)); 
+        
+
+        int a = 8;
+
+        System.out.println(a >>> 1);
+        System.out.println(a >>> 2);
+        //even odd old method
+
+        int a = 8;
+        if(a%2==0){
+            System.out.println("Even number");
+        }
+        else{
+            System.out.println("Odd number");
+        }
+    */
+    int n=11;
+    if((n & 1)==0){
+        System.out.println("Even number");
+    }
+    else{
+        System.out.println("Odd number");
+    }
+    }
+}
