@@ -40,13 +40,31 @@ public class BitwiseOperator {
         else{
             System.out.println("Odd number");
         }
-    */
+    
     int n=11;
     if((n & 1)==0){
         System.out.println("Even number");
     }
     else{
         System.out.println("Odd number");
+    } */
+   //to check the number the set bit one is present or not
+   int n=5;
+   int count=0;
+    while(n>0){
+        if((n & 1)==1){
+            count++;
+        }
+        n=n>>1;
     }
-    }
+    System.out.println("Number of set bits: " + count);
+   //to check the number is power of 2 or not
+   /*int n=16;
+    if((n & (n-1))==0){
+          System.out.println("Power of 2");
+     }
+     else{
+          System.out.println("Not a power of 2");
+    }*/
+}
 }
